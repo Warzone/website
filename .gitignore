@@ -1,25 +1,29 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
 node_modules/
-.pnp
-.pnp.js
+.npm
 
-# testing
-coverage/
+# Output
+.output
+.wrangler
+.cloudflare
+.idea
+/.svelte-kit
+/build
 
-# production
-build/
-
-# misc
+# OS
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+__MACOSX/
+*~
+.directory
+[Dd]esktop.ini
+Thumbs.db
+*.lnk
 
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
 
-.vscode/
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
