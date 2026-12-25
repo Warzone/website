@@ -1,0 +1,31 @@
+---
+title: History of Warzone
+description: The complicated history of Warzone starting from 2014 to the present.
+updated: 2026-12-22
+---
+
+Warzone was founded by [Luuke](/p/Luuke) (also known as Luke Chatton) on December 20, 2014, just one month after launching Minehut. It drew inspiration from the now-defunct Overcast Network (OCN) and Avicus Network. Initially, Warzone used [CardinalPGM](https://github.com/WarzoneMC/LegacyWZ), a community recreation of OCN's proprietary "Project Ares" PGM plugin. Unlike its contemporaries, Warzone only offered the "Destroy the Wool" gamemode. Additionally, it used a standard kit system with various special abilities rather than allowing custom kits for individual maps. Players could purchase these kits using in-game currency earned by participating in matches.
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1 print:hidden">
+  <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/FNeGMOwtQRw?rel=0&iv_load_policy=3" title="YouTube video player 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/MSxfxpk9BXw?rel=0&iv_load_policy=3" title="YouTube video player 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/ywQzQjkALOs?rel=0&iv_load_policy=3" title="YouTube video player 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/l4Lcshh-hVk?rel=0&iv_load_policy=3" title="YouTube video player 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</div>
+
+_Note: unfortunately, information covering early Minehut and Warzone history is hard to come by. Almost everything we know comes from firsthand accounts, old player-uploaded videos, and surviving software source code. A lot of content from this era, including maps, is believed to be permanently lost._
+
+By mid-2015, Minehut had temporarily shut down while Warzone transitioned to a standalone server. During this period, the server went through several rebrands, such as Stormnet, MCWars, a three-server split into Valor/Havoc/Infected, and TeamGG, before eventually returning to the Warzone name and reuniting with Minehut. Valor was the mainstream server that had Destroy the Wool and the newly-implemented Capture the Wool maps, while Havoc consisted of Elimination (now Team Deathmatch) and Infection maps.
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1 print:hidden">
+  <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/lkOHw0wgNk8?rel=0&iv_load_policy=3" title="YouTube video player 5" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write;encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/ITWVpM7XGi4?rel=0&iv_load_policy=3" title="YouTube video player 6" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write;encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</div>
+
+Over the next two years, the server experienced significant downtime. Warzone reopened in July 2017 with a separate staff team, a new Discord server, and [Team Game Manager (TGM)](https://github.com/WarzoneMC/tgm), a plugin developed in-house to replace the aging CardinalPGM system. TGM was notable for its flexibility, allowing maps to specify custom kits while retaining some special-ability kits used on arcade maps. A player statistics reset took place in February 2018, marking the earliest date tracked by Warzone's current database.
+
+In September 2018, Super League Gaming bought Minehut, prompting Luuke to step down as administrator. However, the buyout did not include Warzone, unexpectedly leaving Luuke as its sole owner. At this point, there was no formal staff hierarchy beyond a group of senior moderators managing the server. As a result, [BennyDoesStuff](/p/BennyDoesStuff) was promoted to administrator, and in October, Luuke transferred ownership to [Gamer](/p/Gamer) (better known as Lucas), who continued developing TGM.
+
+In February 2019, a Minehut data breach disrupted Warzone's operations, forcing the staff team to move to a temporary standalone server until returning to Minehut in May. During this stretch, Lucas stepped back in April 2019 and transferred full ownership of Warzone to BennyDoesStuff, who still owns the server today. Meanwhile, the downtime led to a slump in player activity that persisted until the onset of the COVID-19 pandemic brought more players back online in early 2020. Over the following years, Warzone introduced community-created maps alongside new gamemodes such as Capture the Flag (CTF) and King of the Hill (KoTH).
+
+In 2022, the "Big Update" took place when Warzone switched from TGM to the open-source [PvP Game Manager (PGM)](https://pgm.dev) plugin as the server's new foundation. The update also introduced a complete player statistics reset, a true 1.8 PvP system, and a much larger map and gamemode collection developed with assistance from Overcast Community and Stratus Network members. In 2024, Warzone began offering two modes: Classic for players who preferred Minecraft 1.8 combat, and Modern for those favoring newer Minecraft versions.
